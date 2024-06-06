@@ -29,14 +29,7 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 - **Database**: MongoDB
 - **Others**: Expo, Google Maps API
 
-## Getting Started
-
-### Prerequisites
-- Node.js
-- npm or yarn
-- Expo CLI
-
-### Installation
+## Run Locally
 1. Clone the repository
    ```bash
    git clone https://github.com/NafisFuadShahid/munchMate.git
