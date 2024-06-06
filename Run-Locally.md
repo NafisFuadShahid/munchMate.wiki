@@ -4,9 +4,9 @@
 
 ### Clone the project
 ```bash
-git clone https://github.com/NafisFuadShahid/munchMate.git
+git clone https://github.com/NafisFuadShahid/munchMate.git```
 
-```cd munchMate```
+cd munchMate
 
 ```cd munchMate```
 
