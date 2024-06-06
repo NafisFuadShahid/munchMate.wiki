@@ -19,11 +19,15 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 ![Screenshot 1](https://github.com/NafisFuadShahid/munchMate/raw/main/images/screenshot1.png)
 ![Screenshot 2](https://github.com/NafisFuadShahid/munchMate/raw/main/images/map-feature.png)
 
-### Tech Stack
-- **Frontend**: React Native
-- **Backend**: Node.js, Express
-- **Database**: MongoDB
-- **Others**: Expo, Google Maps API
+## Tech Stack
+
+#### Client
+- **Framework**: React Native
+- **Styling**: Tailwind CSS for React Native
+- **Others**: Expo, JavaScript
+
+#### Database
+- **Database**: Sanity
 
 # Run Locally
 
