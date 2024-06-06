@@ -1,5 +1,3 @@
-# Installation
-
 ## Run Locally
 
 ### Clone the project
