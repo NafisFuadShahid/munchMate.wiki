@@ -2,18 +2,41 @@
 
 MunchMate is a restaurant reservation system with a map feature to help you find the best places to dine. 
 
-![MunchMate Screenshot](https://github.com/NafisFuadShahid/munchMate/raw/main/path-to-your-image1.png)
-![MunchMate Map Feature](https://github.com/NafisFuadShahid/munchMate/raw/main/path-to-your-image2.png)
-
-## Features
-
-- **Map Feature**: Find restaurants near you.
-- **Reservation System**: Easily book a table at your favorite restaurant.
+![MunchMate Screenshot](https://github.com/NafisFuadShahid/munchMate/raw/main/images/screenshot1.png)
+![MunchMate Map Feature](https://github.com/NafisFuadShahid/munchMate/raw/main/images/map-feature.png)
 
 ## Table of Contents
 
-- [Overview](Overview)
-- [Installation](Installation)
-- [Usage](Usage)
-- [Contributing](Contributing)
-- [License](License)
+- [About the Project](#about-the-project)
+  - [Screenshots](#screenshots)
+  - [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+  - [Run Locally](#run-locally)
+  - [Deployment](#deployment)
+- [Contact](#contact)
+
+## About the Project
+
+### Screenshots
+![Screenshot 1](https://github.com/NafisFuadShahid/munchMate/raw/main/images/screenshot1.png)
+![Screenshot 2](https://github.com/NafisFuadShahid/munchMate/raw/main/images/map-feature.png)
+
+### Tech Stack
+- **Frontend**: React Native
+- **Backend**: Node.js, Express
+- **Database**: MongoDB
+- **Others**: Expo, Google Maps API
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- npm or yarn
+- Expo CLI
+
+### Installation
+1. Clone the repository
+   ```bash
+   git clone https://github.com/NafisFuadShahid/munchMate.git
