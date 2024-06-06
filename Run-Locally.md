@@ -4,10 +4,16 @@
 
 ### Clone the project
 ```bash
-git clone https://github.com/NafisFuadShahid/munchMate.git```
+git clone https://github.com/NafisFuadShahid/munchMate.git
 
+### Go to project directory
+```bash
 cd munchMate
 
-```cd munchMate```
+### Install dependencies
+```bash
+npx expo install
 
-```npx expo start```
+### Start the server
+```bash
+npx expo start
