@@ -1,6 +1,6 @@
 # MunchMate
 
-MunchMate is a restaurant reservation system with a map feature to help you find the best places to dine. 
+MunchMate is a comprehensive food delivery and reservation system designed to bring your favorite dishes right to your doorstep while also offering the convenience of restaurant reservations.MunchMate combines the ease of food delivery with a sophisticated reservation system, ensuring you can enjoy your preferred meals at home or dine-in at the best local eateries hassle-free.
 
 ![MunchMate Screenshot](https://github.com/NafisFuadShahid/munchMate/raw/main/images/screenshot1.png)
 ![MunchMate Map Feature](https://github.com/NafisFuadShahid/munchMate/raw/main/images/map-feature.png)
