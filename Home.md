@@ -25,7 +25,7 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 - **Database**: MongoDB
 - **Others**: Expo, Google Maps API
 
-#Run Locally
+# Run Locally
 
 ### Clone the project
 ```bash
