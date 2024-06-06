@@ -10,7 +10,7 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 - [About the Project](#about-the-project)
   - [Screenshots](#screenshots)
   - [Tech Stack](#tech-stack)
-- Run Locally
+- [Run Locally]
 - [Contact](#contact)
 
 ## About the Project
