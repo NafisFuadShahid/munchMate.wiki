@@ -1,20 +1,20 @@
 ```markdown
 ### Clone the project
-\```bash
+```bash
 git clone https://github.com/NafisFuadShahid/munchMate.git
-\```
+```
 
 ### Change to the project directory
-\```bash
+```bash
 cd munchMate
-\```
+```
 
 ### Install dependencies
-\```bash
+```bash
 npx expo install
-\```
+```
 
 ### Start the server
-\```bash
+```bash
 npx expo start
-\```
+```
