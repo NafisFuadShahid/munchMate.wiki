@@ -1,9 +1,4 @@
-# MunchMate
-
-MunchMate is a comprehensive food delivery and reservation system designed to bring your favorite dishes right to your doorstep while also offering the convenience of restaurant reservations.MunchMate combines the ease of food delivery with a sophisticated reservation system, ensuring you can enjoy your preferred meals at home or dine-in at the best local eateries hassle-free.
-
-
-## Table of Contents
+# Table of Contents
 
 - [About the Project](#about-the-project)
   - [Screenshots](#screenshots)
@@ -11,9 +6,10 @@ MunchMate is a comprehensive food delivery and reservation system designed to br
 - [Run Locally](#run-locally)
 - [Contact](#contact)
 
-## About the Project
+# About the Project
+MunchMate is a comprehensive food delivery and reservation system designed to bring your favorite dishes right to your doorstep while also offering the convenience of restaurant reservations.MunchMate combines the ease of food delivery with a sophisticated reservation system, ensuring you can enjoy your preferred meals at home or dine-in at the best local eateries hassle-free.
 
-### Screenshots
+## Screenshots
 ![Screenshot 1](https://github.com/NafisFuadShahid/munchMate/raw/main/images/screenshot1.png)
 ![Screenshot 2](https://github.com/NafisFuadShahid/munchMate/raw/main/images/map-feature.png)
 
@@ -49,6 +45,6 @@ npx expo install
 npx expo start
 ```
 
-## Contact
+# Contact
 
 You can find me on Facebook [Nafis Fuad Shahid](https://www.facebook.com/nafis.fuad.169)
