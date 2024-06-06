@@ -10,7 +10,7 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 - [About the Project](#about-the-project)
   - [Screenshots](#screenshots)
   - [Tech Stack](#tech-stack)
-- [Run Locally](#how-to-run-on-your-local-device)
+- [Run Locally](#run-locally)
 - [Contact](#contact)
 
 ## About the Project
@@ -24,5 +24,4 @@ MunchMate is a restaurant reservation system with a map feature to help you find
 - **Backend**: Node.js, Express
 - **Database**: MongoDB
 - **Others**: Expo, Google Maps API
-
 
